@@ -1,0 +1,575 @@
+:root {
+    --ink: #182430;
+    --ink-deep: #101923;
+    --panel: #1f2e3c;
+    --panel-light: #28394a;
+    --mergel: #eadfc4;
+    --mergel-soft: #c9bd9e;
+    --wine: #9c3f4f;
+    --wine-bright: #c2586a;
+    --maas: #5c8ea3;
+    --gold: #cf9a4a;
+    --line: rgba(234, 223, 196, 0.14);
+    --radius: 2px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--ink);
+    color: var(--mergel);
+    font-family: 'Work Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Fraunces', serif;
+    font-weight: 600;
+    margin: 0;
+    color: var(--mergel);
+}
+
+.eyebrow {
+    font-family: 'IBM Plex Mono', monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    font-size: 0.72rem;
+    color: var(--gold);
+    display: flex;
+    align-items: center;
+    gap: 0.6em;
+}
+
+.eyebrow::before {
+    content: "";
+    width: 22px;
+    height: 1px;
+    background: var(--gold);
+}
+
+a {
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+section {
+    padding: 4.5rem 1.4rem;
+}
+
+.wrap {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
+}
+
+/* ---------- NAV ---------- */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(16, 25, 35, 0.92);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--line);
+}
+
+nav {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.9rem 1.4rem;
+}
+
+.brand {
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    font-size: 1.15rem;
+    letter-spacing: 0.01em;
+}
+
+.brand span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: none;
+    gap: 1.6rem;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.76rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--mergel-soft);
+    transition: color .2s;
+    padding: 0.3rem 0;
+    border-bottom: 1px solid transparent;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+    border-color: var(--gold);
+}
+
+.menu-btn {
+    background: none;
+    border: 1px solid var(--line);
+    color: var(--mergel);
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.menu-btn svg {
+    width: 18px;
+    height: 18px;
+}
+
+.mobile-panel {
+    display: none;
+    flex-direction: column;
+    background: var(--ink-deep);
+    border-bottom: 1px solid var(--line);
+}
+
+.mobile-panel.open {
+    display: flex;
+}
+
+.mobile-panel a {
+    padding: 0.9rem 1.4rem;
+    text-decoration: none;
+    color: var(--mergel-soft);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    border-top: 1px solid var(--line);
+}
+
+@media(min-width:760px) {
+    .nav-links {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: none;
+    }
+}
+
+/* ---------- BRIDGE ARCH DIVIDER (signature element) ---------- */
+.arches {
+    height: 34px;
+    width: 100%;
+    background-repeat: repeat-x;
+    background-size: 68px 34px;
+    background-position: center;
+    background-image: radial-gradient(circle at 34px 0, transparent 24px, var(--ink-deep) 25px);
+}
+
+.arches.flip {
+    transform: scaleY(-1);
+}
+
+.arches.on-panel {
+    background-image: radial-gradient(circle at 34px 0, transparent 24px, var(--panel) 25px);
+}
+
+/* ---------- HERO ---------- */
+.hero {
+    padding-top: 3.6rem;
+    padding-bottom: 0;
+    background:
+        linear-gradient(180deg, rgba(16, 25, 35, 0.15), var(--ink) 88%),
+        radial-gradient(ellipse at 20% 0%, rgba(92, 142, 163, 0.28), transparent 60%),
+        var(--ink-deep);
+}
+
+.hero .wrap {
+    padding-bottom: 3.2rem;
+}
+
+.hero h1 {
+    font-size: clamp(2.6rem, 9vw, 4.6rem);
+    line-height: 0.98;
+    margin-top: 0.9rem;
+    letter-spacing: -0.01em;
+}
+
+.hero h1 em {
+    font-style: italic;
+    color: var(--wine-bright);
+}
+
+.hero p.lead {
+    max-width: 46ch;
+    margin-top: 1.1rem;
+    color: var(--mergel-soft);
+    font-size: 1.05rem;
+}
+
+.hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-top: 2rem;
+}
+
+.pill {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.74rem;
+    letter-spacing: 0.05em;
+    padding: 0.5rem 0.85rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    color: var(--mergel-soft);
+}
+
+.pill strong {
+    color: var(--gold);
+    font-weight: 500;
+}
+
+/* ---------- INTRO ---------- */
+.intro {
+    background: var(--ink);
+}
+
+.intro-grid {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: 1fr;
+}
+
+.intro p {
+    color: var(--mergel-soft);
+    max-width: 62ch;
+}
+
+.stat-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+    margin-top: 2rem;
+}
+
+.stat {
+    background: var(--ink);
+    padding: 1.1rem 0.8rem;
+}
+
+.stat b {
+    display: block;
+    font-family: 'Fraunces', serif;
+    font-size: 1.7rem;
+    color: var(--wine-bright);
+}
+
+.stat span {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--mergel-soft);
+}
+
+/* ---------- SECTION HEADS ---------- */
+.section-head {
+    margin-bottom: 2.2rem;
+}
+
+.section-head h2 {
+    font-size: clamp(1.8rem, 5vw, 2.5rem);
+    margin-top: 0.6rem;
+}
+
+.section-head p {
+    color: var(--mergel-soft);
+    max-width: 56ch;
+    margin-top: 0.7rem;
+}
+
+/* ---------- SIGHTS (bezienswaardigheden) ---------- */
+.sights {
+    background: var(--panel);
+}
+
+.sight-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+}
+
+.sight {
+    background: var(--panel);
+    padding: 1.6rem;
+    position: relative;
+}
+
+.sight .num {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.7rem;
+    color: var(--gold);
+    letter-spacing: 0.06em;
+}
+
+.sight h3 {
+    font-size: 1.28rem;
+    margin-top: 0.5rem;
+}
+
+.sight p {
+    color: var(--mergel-soft);
+    margin-top: 0.55rem;
+    font-size: 0.95rem;
+}
+
+.sight .tag {
+    display: inline-block;
+    margin-top: 0.9rem;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.66rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--maas);
+    border: 1px solid rgba(92, 142, 163, 0.4);
+    padding: 0.25rem 0.55rem;
+    border-radius: var(--radius);
+}
+
+@media(min-width:640px) {
+    .sight-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* ---------- ACTIVITIES ---------- */
+.activities {
+    background: var(--ink);
+}
+
+.activity-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin-top: 1rem;
+}
+
+.activity {
+    display: grid;
+    grid-template-columns: 56px 1fr;
+    gap: 1rem;
+    padding: 1.3rem 0;
+    border-top: 1px solid var(--line);
+}
+
+.activity:last-child {
+    border-bottom: 1px solid var(--line);
+}
+
+.activity .time {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.72rem;
+    color: var(--gold);
+    padding-top: 0.15rem;
+}
+
+.activity h3 {
+    font-size: 1.1rem;
+}
+
+.activity p {
+    color: var(--mergel-soft);
+    margin-top: 0.4rem;
+    font-size: 0.94rem;
+}
+
+/* ---------- TIPS ---------- */
+.tips {
+    background: var(--panel-light);
+}
+
+.tip-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.4rem;
+    margin-top: 1rem;
+}
+
+.tip {
+    border-left: 2px solid var(--wine-bright);
+    padding-left: 1rem;
+}
+
+.tip h3 {
+    font-size: 1.05rem;
+    color: var(--mergel);
+}
+
+.tip p {
+    color: var(--mergel-soft);
+    margin-top: 0.4rem;
+    font-size: 0.93rem;
+}
+
+@media(min-width:640px) {
+    .tip-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* ---------- MAP ---------- */
+.map-section {
+    background: var(--ink);
+}
+
+.map-frame {
+    border: 1px solid var(--line);
+    overflow: hidden;
+    margin-top: 1.6rem;
+}
+
+.map-frame iframe {
+    width: 100%;
+    height: 340px;
+    border: 0;
+    display: block;
+    filter: grayscale(0.25) contrast(1.05);
+}
+
+.legend {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
+    margin-top: 1.6rem;
+}
+
+.legend-item {
+    display: flex;
+    align-items: baseline;
+    gap: 0.7rem;
+    font-size: 0.92rem;
+    color: var(--mergel-soft);
+}
+
+.legend-item .dot {
+    flex: none;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--wine-bright);
+    margin-top: 0.35em;
+}
+
+.legend-item b {
+    color: var(--mergel);
+    font-weight: 500;
+}
+
+@media(min-width:640px) {
+    .legend {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* ---------- PACKING ---------- */
+.packing {
+    background: var(--panel);
+}
+
+.pack-list {
+    columns: 1;
+    gap: 2rem;
+    margin-top: 1.2rem;
+}
+
+.pack-list li {
+    margin-bottom: 0.55rem;
+    color: var(--mergel-soft);
+    font-size: 0.95rem;
+}
+
+@media(min-width:640px) {
+    .pack-list {
+        columns: 2;
+    }
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+    background: var(--ink-deep);
+    padding: 3rem 1.4rem 2.2rem;
+    border-top: 1px solid var(--line);
+}
+
+footer .wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+}
+
+footer h3 {
+    font-size: 1.3rem;
+}
+
+footer p {
+    color: var(--mergel-soft);
+    font-size: 0.92rem;
+}
+
+.foot-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.6rem;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.72rem;
+    color: var(--mergel-soft);
+    letter-spacing: 0.04em;
+}
+
+.foot-meta strong {
+    color: var(--gold);
+    display: block;
+    margin-bottom: 0.2rem;
+    font-weight: 500;
+}
+
+@media(min-width:760px) {
+    section {
+        padding: 6rem 2rem;
+    }
+
+    .intro-grid {
+        grid-template-columns: 1.1fr 0.9fr;
+    }
+}

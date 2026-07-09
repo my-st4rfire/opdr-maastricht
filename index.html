@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excursie Maastricht — Studentengids</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="brand">MAASTRICHT<span>.</span></div>
+            <div class="nav-links">
+                <a href="#bestemming">Bestemming</a>
+                <a href="#bezienswaardigheden">Bezienswaardigheden</a>
+                <a href="#activiteiten">Activiteiten</a>
+                <a href="#tips">Tips</a>
+                <a href="#kaart">Kaart</a>
+            </div>
+            <button class="menu-btn" id="menuBtn" aria-label="Menu openen" aria-expanded="false">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 6h18M3 12h18M3 18h18" />
+                </svg>
+            </button>
+        </nav>
+        <div class="mobile-panel" id="mobilePanel">
+            <a href="#bestemming">Bestemming</a>
+            <a href="#bezienswaardigheden">Bezienswaardigheden</a>
+            <a href="#activiteiten">Activiteiten</a>
+            <a href="#tips">Tips</a>
+            <a href="#kaart">Kaart</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="wrap">
+            <div class="eyebrow">Studentenexcursie · 2 dagen</div>
+            <h1>De oudste stad<br>van <em>Nederland</em></h1>
+            <p class="lead">Waar de Maas de grens tussen België en Nederland doorsnijdt, ligt een stad met Romeinse
+                fundamenten, een universiteit vol internationale studenten en een terrascultuur die geen enkele andere
+                Nederlandse stad evenaart.</p>
+            <div class="hero-meta">
+                <div class="pill">Vertrek: <strong>08:00 · centraal station</strong></div>
+                <div class="pill">Groep: <strong>±30 studenten</strong></div>
+                <div class="pill">waar: <strong>Maastricht</strong></div>
+            </div>
+        </div>
+        <div class="arches"></div>
+    </section>
+
+    <section class="intro" id="bestemming">
+        <div class="wrap intro-grid">
+            <div>
+                <div class="eyebrow">Over de bestemming</div>
+                <h2 style="margin-top:0.6rem; font-size:clamp(1.8rem,5vw,2.4rem);">Bourgondisch, historisch,
+                    grensverleggend</h2>
+                <p style="margin-top:1rem;">Maastricht is al meer dan tweeduizend jaar bewoond en voelt daar ook naar:
+                    smalle straatjes van mergelsteen, Romeinse resten onder winkelcentra en een historische kern die
+                    vrijwel volledig intact is gebleven. Tegelijk is het een jonge stad — dankzij Universiteit
+                    Maastricht bestaat een groot deel van de bevolking uit studenten uit heel Europa.</p>
+                <p style="margin-top:0.9rem;">De stad ligt op het snijpunt van drie landen. Die ligging is voelbaar in
+                    de keuken, de architectuur en het tempo: hier wordt uitgebreid geluncht, lang getafeld op het terras
+                    en gewinkeld in straten die net zo goed in Luik of Aken zouden kunnen liggen.</p>
+            </div>
+            <div class="stat-row">
+                <div class="stat"><b>50 v.Chr.</b><span>Romeinse oorsprong</span></div>
+                <div class="stat"><b>16.000+</b><span>studenten in de stad</span></div>
+                <div class="stat"><b>3</b><span>landen op fietsafstand</span></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="arches on-panel"></div>
+
+    <section class="sights" id="bezienswaardigheden">
+        <div class="wrap">
+            <div class="section-head">
+                <div class="eyebrow">Programma overdag</div>
+                <h2>Bezienswaardigheden</h2>
+                <p>Acht plekken die samen laten zien waarom Maastricht anders is dan de rest van Nederland — van
+                    ondergrondse grotten tot een boekhandel in een kerk.</p>
+            </div>
+            <div class="sight-grid">
+                <div class="sight">
+                    <div class="num">01</div>
+                    <h3>Vrijthof</h3>
+                    <p>Het grote centrale plein, omringd door de Sint-Servaasbasiliek en de Sint-Janskerk. Overdag een
+                        terrassenplein, in december het decor van een van de bekendste kerstmarkten van het land.</p>
+                    <span class="tag">Startpunt</span>
+                </div>
+                <div class="sight">
+                    <div class="num">02</div>
+                    <h3>Sint-Servaasbrug</h3>
+                    <p>De oudste brug van Nederland, gebouwd in de 13e eeuw op Romeinse fundamenten. Verbindt de
+                        binnenstad met Wyck en biedt het mooiste uitzicht over de Maas.</p>
+                    <span class="tag">Fotomoment</span>
+                </div>
+                <div class="sight">
+                    <div class="num">03</div>
+                    <h3>Boekhandel Dominicanen</h3>
+                    <p>Een 13e-eeuwse kerk, sinds 2006 omgebouwd tot boekwinkel. National Geographic riep hem uit tot
+                        mooiste boekhandel ter wereld — verplichte stop, ook als je geen boeken koopt.</p>
+                    <span class="tag">Gratis</span>
+                </div>
+                <div class="sight">
+                    <div class="num">04</div>
+                    <h3>Sint-Pietersberg &amp; grotten</h3>
+                    <p>Eeuwenoude mergelgroeves met kilometers gangenstelsel, ooit schuilplaats tijdens oorlogen. Alleen
+                        te bezoeken met gids — reserveer als groep vooraf.</p>
+                    <span class="tag">Reserveren</span>
+                </div>
+                <div class="sight">
+                    <div class="num">05</div>
+                    <h3>Helpoort</h3>
+                    <p>De oudste bewaard gebleven stadspoort van Nederland (1229), onderdeel van de eerste stadsmuur.
+                        Klein, maar tastbare geschiedenis midden in een woonwijk.</p>
+                    <span class="tag">10 min. bezoek</span>
+                </div>
+                <div class="sight">
+                    <div class="num">06</div>
+                    <h3>Bonnefantenmuseum</h3>
+                    <p>Herkenbaar aan de raketvormige koepel, met oude meesters en hedendaagse kunst onder één dak.
+                        Studentenkorting aan de kassa met collegekaart.</p>
+                    <span class="tag">Studentenkorting</span>
+                </div>
+                <div class="sight">
+                    <div class="num">07</div>
+                    <h3>Markt &amp; Stadhuis</h3>
+                    <p>Het 17e-eeuwse stadhuis van Pieter Post staat vrijstaand midden op het plein. Woensdag- en
+                        vrijdagochtend is hier de streekmarkt met Limburgse producten.</p>
+                    <span class="tag">Markt: wo &amp; vr</span>
+                </div>
+                <div class="sight">
+                    <div class="num">08</div>
+                    <h3>Wyck &amp; Bassin</h3>
+                    <p>De hippe overkant van de brug: kleine ontwerpwinkels, koffiebranders en de voormalige haven
+                        Bassin, nu vol foodhallen en bars — favoriet onder studenten.</p>
+                    <span class="tag">Avondprogramma</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="arches flip"></div>
+
+    <section class="activities" id="activiteiten">
+        <div class="wrap">
+            <div class="section-head">
+                <div class="eyebrow">Voor de groep</div>
+                <h2>Activiteiten voor studenten</h2>
+                <p>Een voorstel voor twee dagen — flexibel te combineren, en met genoeg ruimte om zelf te ontdekken.</p>
+            </div>
+            <div class="activity-list">
+                <div class="activity">
+                    <div class="time">Dag 1<br>10:00</div>
+                    <div>
+                        <h3>Wandeling door de binnenstad</h3>
+                        <p>Met gids langs Vrijthof, Sint-Servaasbrug en Helpoort. Goede manier om je snel te oriënteren
+                            voordat je zelf verder trekt.</p>
+                    </div>
+                </div>
+                <div class="activity">
+                    <div class="time">Dag 1<br>13:00</div>
+                    <div>
+                        <h3>Lunch op eigen gelegenheid in Wyck</h3>
+                        <p>Verspreid de groep over de kleine eetgelegenheden rond het Bassin — kies zelf iets uit budget
+                            of ga voor een uitgebreid Bourgondisch middagje.</p>
+                    </div>
+                </div>
+                <div class="activity">
+                    <div class="time">Dag 1<br>15:30</div>
+                    <div>
+                        <h3>Rondvaart over de Maas</h3>
+                        <p>Een uur varen langs de oevers, met zicht op de forten en de skyline vanaf het water — goed
+                            moment om even niets te hoeven regelen.</p>
+                    </div>
+                </div>
+                <div class="activity">
+                    <div class="time">Dag 1<br>20:00</div>
+                    <div>
+                        <h3>Kroegentocht studentenbuurt</h3>
+                        <p>Rond het Vrijthof en de Platielstraat zit een dichte cluster studentencafés. Een informele
+                            avond aansluiten bij lokale studenten kan zo ontstaan.</p>
+                    </div>
+                </div>
+                <div class="activity">
+                    <div class="time">Dag 2<br>10:00</div>
+                    <div>
+                        <h3>Grottentocht Sint-Pietersberg</h3>
+                        <p>Met warme kleding en stevige schoenen de ondergrondse gangen in — een gids vertelt over
+                            smokkelaars, schuilkelders en 8000 jaar geschiedenis.</p>
+                    </div>
+                </div>
+                <div class="activity">
+                    <div class="time">Dag 2<br>13:30</div>
+                    <div>
+                        <h3>Vrije middag: markt, musea of fietsen</h3>
+                        <p>Splits de groep op naar interesse: de streekmarkt op de Markt, het Bonnefantenmuseum, of een
+                            fietstocht langs de Maas richting België.</p>
+                    </div>
+                </div>
+                <div class="activity">
+                    <div class="time">Dag 2<br>17:00</div>
+                    <div>
+                        <h3>Afsluitend diner &amp; terugreis</h3>
+                        <p>Gezamenlijk diner in de binnenstad voordat de bus of trein terug vertrekt — reserveer als
+                            groep om lange wachttijden te voorkomen.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="tips" id="tips">
+        <div class="wrap">
+            <div class="section-head">
+                <div class="eyebrow">Praktisch</div>
+                <h2>Tips voor studenten</h2>
+                <p>Kleine dingen die het verschil maken tussen een goede en een geweldige excursie.</p>
+            </div>
+            <div class="tip-grid">
+                <div class="tip">
+                    <h3>Neem contant geld mee</h3>
+                    <p>Op de streekmarkt en bij kleinere kraampjes wordt niet altijd gepind. Een paar briefjes van 10
+                        euro voorkomen gedoe.</p>
+                </div>
+                <div class="tip">
+                    <h3>Collegekaart altijd bij je</h3>
+                    <p>Musea, de grotten en sommige rondvaarten geven studentenkorting — vaak zonder dat je ernaar hoeft
+                        te vragen, gewoon laten zien.</p>
+                </div>
+                <div class="tip">
+                    <h3>De binnenstad is compact</h3>
+                    <p>Alles ligt op loopafstand van elkaar. Een fiets is leuk voor de Maasoevers, maar binnen de
+                        singels kom je te voet sneller vooruit.</p>
+                </div>
+                <div class="tip">
+                    <h3>Reserveer de grotten vooraf</h3>
+                    <p>De mergelgrotten zijn alleen met gids te bezoeken en raken snel vol in het weekend — boek als
+                        groep minstens een week van tevoren.</p>
+                </div>
+                <div class="tip">
+                    <h3>Frans en Duits komen van pas</h3>
+                    <p>Door de ligging vlak bij de grens spreken veel mensen ook Frans of Duits naast Nederlands —
+                        handig als je even wilt oefenen.</p>
+                </div>
+                <div class="tip">
+                    <h3>Terrassen sluiten niet vroeg</h3>
+                    <p>Waar veel Nederlandse steden om 22:00 uitsterven, blijft het rond het Vrijthof tot laat gezellig
+                        druk — neem er de tijd voor.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="map-section" id="kaart">
+        <div class="wrap">
+            <div class="section-head">
+                <div class="eyebrow">Oriëntatie</div>
+                <h2>Kaart van de bestemming</h2>
+                <p>De binnenstad ligt compact rond de Maas — de meeste bezienswaardigheden liggen binnen vijftien
+                    minuten lopen van elkaar.</p>
+            </div>
+            <div class="map-frame">
+                <iframe src="https://www.google.com/maps?q=Vrijthof,+Maastricht&output=embed" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Kaart van Maastricht met het Vrijthof als middelpunt">
+                </iframe>
+            </div>
+            <div class="legend">
+                <div class="legend-item"><span class="dot"></span><span><b>Vrijthof</b> — centraal verzamelpunt en
+                        startpunt van de wandeling</span></div>
+                <div class="legend-item"><span class="dot"></span><span><b>Sint-Servaasbrug</b> — verbindt binnenstad
+                        met Wyck, 5 min. van het Vrijthof</span></div>
+                <div class="legend-item"><span class="dot"></span><span><b>Boekhandel Dominicanen</b> — 3 min. lopen
+                        vanaf het Vrijthof</span></div>
+                <div class="legend-item"><span class="dot"></span><span><b>Sint-Pietersberg</b> — zuidrand van de stad,
+                        ca. 25 min. lopen of met de bus</span></div>
+                <div class="legend-item"><span class="dot"></span><span><b>Helpoort</b> — 10 min. lopen ten zuiden van
+                        het centrum</span></div>
+                <div class="legend-item"><span class="dot"></span><span><b>Bassin (Wyck)</b> — direct aan de overkant
+                        van de Sint-Servaasbrug</span></div>
+            </div>
+        </div>
+    </section>
+
+    <div class="arches on-panel"></div>
+
+    <section class="packing">
+        <div class="wrap">
+            <div class="section-head">
+                <div class="eyebrow">Voorbereiding</div>
+                <h2>Wat neem je mee?</h2>
+            </div>
+            <ul class="pack-list">
+                <li>Stevige loopschoenen — de kasseien in de binnenstad zijn ongenadig voor sneakers zonder profiel</li>
+                <li>Warme trui of jas, ook in de zomer — in de mergelgrotten is het jaarrond rond de 10°C</li>
+                <li>Collegekaart voor studentenkorting bij musea en attracties</li>
+                <li>Contant geld voor de markt en kleinere terrassen</li>
+                <li>Powerbank — een dag vol foto's put je telefoon sneller uit dan je denkt</li>
+                <li>OV-chipkaart of contactloze bankpas voor bus en trein</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap">
+            <h3>Tot in Maastricht<span style="color:var(--gold);">.</span></h3>
+            <p>Vragen over het programma, vervoer of de indeling van de groep? Neem contact op met de excursiecommissie.
+            </p>
+            <div class="foot-meta">
+                <div><strong>Vertrekpunt</strong>Centraal Station, spoor 3</div>
+                <div><strong>Contact</strong>excursie@universiteit.nl</div>
+                <div><strong>Groepsapp</strong>gedeeld via e-mail vooraf</div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menuBtn');
+        const mobilePanel = document.getElementById('mobilePanel');
+        menuBtn.addEventListener('click', () => {
+            const isOpen = mobilePanel.classList.toggle('open');
+            menuBtn.setAttribute('aria-expanded', isOpen);
+        });
+        mobilePanel.querySelectorAll('a').forEach(a => {
+            a.addEventListener('click', () => {
+                mobilePanel.classList.remove('open');
+                menuBtn.setAttribute('aria-expanded', 'false');
+            });
+        });
+    </script>
+
+</body>
+
+</html>
